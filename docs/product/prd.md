@@ -158,6 +158,48 @@ The proposed MVP loop is:
 
 Learning modes such as detailed clinical case discussion, exam simulation, spaced repetition, and procedural skills simulation may be introduced incrementally. They are not all required for the first MVP.
 
+
+
+## 7.1 Initial Anesthesiology Learning Path: Pre-anesthesia Assessment
+
+The first agreed learning-path starting point for the Anesthesiology pilot is **Pre-anesthesia Assessment**. The proposed progression is from structured patient assessment to airway assessment, basic anesthesia concepts, anesthesia pharmacology, and intraoperative monitoring.
+
+The initial Pre-anesthesia Assessment path is divided into:
+1. Orientation and purpose of pre-anesthesia assessment.
+2. Focused history (anamnesis).
+3. Focused physical assessment.
+4. ASA Physical Status and perioperative risk concepts.
+5. Investigations, consultation, and escalation.
+6. Synthesis and structured handover.
+7. Integrated case and knowledge challenge.
+
+### Intended learning outcomes
+
+The learner should be able to explain the assessment workflow; collect relevant history; present focused examination findings; explain and cautiously apply ASA Physical Status in educational cases; identify missing information and findings requiring supervisor review; and communicate a structured summary to the supervising anesthesiologist.
+
+The learning path is educational. It must not train or imply that a student can independently clear a patient, determine fitness for surgery, prescribe or alter medication, or finalize an anesthetic plan. The supervising anesthesiologist retains responsibility for medical status determination, the anesthesia care plan, relevant tests/consultations, and documentation.
+
+### Initial scope assumptions
+
+The first content draft uses adult planned-procedure cases as a manageable starting scope. Pediatric, obstetric, emergency, and specialized pathways require separate learning objectives and clinical review. This is a scope assumption for the pilot, not a statement that those cases are unimportant.
+
+### Content and assessment requirements
+
+Each module should contain learning objectives, concise explanations, curated references, a worked fictional case, one-question-at-a-time knowledge checks, feedback, and resumable progress. Assessment should measure learning evidence and must not be represented as proof of clinical competence. All clinical material, cases, questions, and rubrics require review by an anesthesiology educator before publication.
+
+### Authoritative anchors for initial content review
+
+- ASA Basic Standards for Preanesthesia Care, last amended October 15, 2025: https://www.asahq.org/standards-and-practice-parameters/basic-standards-for-preanesthesia-care
+- ASA Statement on ASA Physical Status Classification System, last amended October 15, 2025 and published in 2026: https://doi.org/10.1097/AO9.0000000000000002
+- NICE NG45, Routine preoperative tests for elective surgery: https://www.nice.org.uk/guidance/ng45
+
+These references are starting anchors, not a substitute for verifying the applicable Indonesian curriculum, local hospital workflow, and source licensing.
+
+### Engineering breakdown
+
+Implementation tasks are tracked in [Pre-anesthesia Assessment Engineering Tasks](../tasks/pre-anesthesia-assessment.md). The work is ordered around learning-path data, clinical content review gates, Mini App presentation, resumable learning sessions, evidence-grounded explanations, knowledge challenges, progress tracking, and end-to-end safety validation.
+
+
 ## 8. AI Companion Behavior
 
 Budi should behave as a supportive learning companion with the following characteristics:
@@ -321,6 +363,8 @@ The following questions remain unresolved and should be answered before the PRD 
 10. What are the expected pilot size, operating budget, and service availability requirements?
 11. What data retention and deletion controls should learners have?
 12. What measurable outcomes and targets will define a successful pilot?
+13. Who will serve as the anesthesiology clinical reviewer, and which local rotation workflow should be mapped?
+14. Is the initial adult planned-procedure case scope appropriate for the pilot?
 
 ## 16. Current Decision Log
 
@@ -345,7 +389,10 @@ The following questions remain unresolved and should be answered before the PRD 
 | AI gateway | 9Router | Existing project direction |
 | RAG/vector DB | RAG required; Qdrant proposed | Direction; technical validation pending |
 | Core database | MariaDB or PostgreSQL | Open |
-| MVP | One complete learning loop for initial pilot | Proposed; detailed scope open |
+| MVP | One complete learning loop for initial pilot, beginning with Pre-anesthesia Assessment | Direction agreed; detailed scope open |
+| Initial Anesthesiology path | Pre-anesthesia Assessment as the first learning path, followed by airway assessment and subsequent foundations | Agreed starting point; content validation pending |
+| Clinical content governance | Clinical review required before learner-facing publication | Required |
+| Pre-anesthesia scope | Initial draft focuses on adult planned-procedure educational cases; special populations and emergencies need separate review | Working assumption |
 
 ---
 
