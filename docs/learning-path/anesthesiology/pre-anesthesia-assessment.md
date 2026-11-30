@@ -49,6 +49,8 @@ Full teaching draft: [Module 0 — Introduction to Pre-anesthesia Assessment](..
 
 ### 1. Focused pre-anesthesia history (anamnesis)
 
+Full teaching draft: [Module 1 — Focused Pre-anesthesia History](../../learning-modules/module-1-focused-pre-anesthesia-history.md).
+
 **Core content**
 - Presenting condition, planned procedure, urgency, and relevant surgical context.
 - Current symptoms and functional impact.
