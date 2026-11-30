@@ -135,3 +135,66 @@ Source-backed content improves traceability; it does not make Doctor Budi an ind
 | 30 Nov 2026 | ASA Basic Standards | Current ASA page reports amended 15 Oct 2025; older hosted PDF still reports affirmation in 2020 |
 | 30 Nov 2026 | ASA Physical Status statement | 2026 journal statement located via DOI |
 | 30 Nov 2026 | NICE NG45 | Official guideline page located; publication year 2016 |
+
+
+## 9. Additional source checks — 30 November 2026
+
+The following items were checked against official or publisher records after the initial bibliography was drafted.
+
+### Indonesian regulatory and national guidance
+
+**Kementerian Kesehatan Republik Indonesia.** *Peraturan Menteri Kesehatan Nomor 519/Menkes/Per/III/2011 tentang Pedoman Penyelenggaraan Pelayanan Anestesiologi dan Terapi Intensif di Rumah Sakit.* JDIH currently lists this regulation as **Berlaku**.
+
+- Official JDIH record: https://jdih.kemkes.go.id/documents/peraturan-menteri-kesehatan-nomor-519menkesperiii2011
+- Official PDF: https://jdih.kemkes.go.id/common/dokumen/2011permenkes519.pdf
+- Potential use: organization of anesthesia services, team structure, supervision, and responsibility boundaries in hospitals.
+- Caution: it is an older regulation. Although JDIH lists it as in force, check its current legal applicability and any later amendments/overriding provisions before relying on it for a legal conclusion. It is not a substitute for the newer clinical PNPK.
+
+**Important supersession record:** *Kepmenkes HK.02.02/Menkes/251/2015 tentang PNPK Anestesiologi dan Terapi Intensif* is explicitly revoked by Diktum KEDELAPAN of *Kepmenkes HK.01.07/Menkes/1541/2022*. Do not cite the 2015 PNPK as current guidance. The 2015 document may be consulted only for historical comparison where useful.
+
+- 2022 PNPK official PDF identifies the 2015 decision as revoked: https://jdih.kemkes.go.id/storage/documents/pdfs/2022kepmenkes1541.pdf
+- The 2022 PNPK decision states that it is a guide for doctors making clinical decisions and a reference for facility SOP development.
+
+### Professional standards and ASA Physical Status
+
+**American Society of Anesthesiologists.** *Basic Standards for Preanesthesia Care.* The ASA official page identifies the Committee on Practice Parameters as the developing body and gives **15 October 2025** as the last amendment date.
+
+- Official page: https://www.asahq.org/standards-and-practice-parameters/basic-standards-for-preanesthesia-care
+- Important access/copyright restriction: the page states that its content may not be copied, modified, distributed, reproduced, or used with AI without prior ASA consent. Therefore, retain this page as a discovery/reference link and metadata record only. Do not ingest, reproduce, paraphrase, or use its protected text in AI-generated module content unless the required permission is obtained. Seek an independently usable authorized source for claim-level audit.
+
+**American Society of Anesthesiologists.** *American Society of Anesthesiologists Statement on ASA Physical Status Classification System.* *Anesthesiology Open.* 2026;1(1):e0002. DOI: https://doi.org/10.1097/AO9.0000000000000002
+
+- The journal record identifies the statement and publication details. The statement explains the purpose of ASA-PS as communicating pre-anesthesia comorbidities and says it is used with other factors to estimate perioperative risk.
+- Use for: Module 3, particularly definitions, examples, and the distinction between ASA-PS and overall perioperative risk.
+- Caution: inspect the article's current license/terms before any AI-assisted extraction or reuse. Citation and linking do not imply permission to reproduce its text.
+
+### NICE guideline — scope and date confirmed
+
+**National Institute for Health and Care Excellence.** *NG45: Routine preoperative tests for elective surgery.* Published 5 April 2016.
+
+- Official overview: https://www.nice.org.uk/guidance/ng45
+- Official recommendations: https://www.nice.org.uk/guidance/ng45/chapter/recommendations
+- Scope confirmed on the official page: people aged over 16 having elective surgery; it excludes pregnant patients, cardiothoracic procedures, and neurosurgery.
+- Potential use: Module 4 as an international comparator for selective testing, not as Indonesian policy.
+- Caution: publication date is confirmed, but a separate formal current-status/review check remains outstanding. Do not describe it as the latest global recommendation.
+
+### Textbook publisher records rechecked
+
+- **Morgan & Mikhail’s Clinical Anesthesiology**, 7th ed., McGraw Hill, 2022. Publisher record confirms authors Butterworth, Mackey, and Wasnick; ISBN 978-1-260-47379-7 (print) and 978-1-260-47380-3 (ebook). https://www.mheducation.com/highered/mhp/product/morgan-mikhail-s-clinical-anesthesiology-seventh-edition.html
+- **Oxford Handbook of Anaesthesia**, 5th ed., Oxford University Press. Publisher record confirms editors, publication November 2021, print availability January 2022, print ISBN 978-0-19-885305-3, and online ISBN 978-0-19-188772-7. https://academic.oup.com/book/36274
+- **Barash, Cullen, and Stoelting’s Clinical Anesthesia**, 9th ed., Lippincott Williams & Wilkins, 2023. Publisher record confirms edition, year, ISBN 978-1-9751-9907-4, and listed contributors Cullen, Stock, and Ortega. https://www.wolterskluwer.com/en/solutions/ovid/barash-cullen-and-stoelting-s-clinical-anesthesia-12530
+
+## 10. Source readiness and remaining gaps
+
+The bibliography is now more useful for planning, but it is **not yet a fully cleared source pack**.
+
+1. The 2022 Indonesian PNPK is the primary national clinical guidance candidate. Its relevant sections must be mapped to each claim in the modules.
+2. The 2011 Permenkes 519 record is listed as in force by JDIH, but its current legal applicability and interaction with later regulations require a legal-status check before using it to make claims about present-day service governance.
+3. The 2015 PNPK is superseded and must not be presented as current.
+4. ASA Basic Standards is a highly relevant discovery reference, but its website's explicit AI-use restriction means its protected text must not be processed or reused by AI without permission.
+5. ASA-PS 2026 is the current candidate for Module 3; check article licensing/access conditions before AI-assisted extraction.
+6. NICE NG45 is an international comparator published in 2016; its current review status and applicability to local Indonesian practice need separate verification.
+7. The textbooks are publisher-verified bibliographically, but actual chapter/page evidence has not yet been checked in accessible copies.
+8. Local hospital SOPs, co-assistant rotation handbook, and the current official anesthesiology education/competency curriculum have not been supplied or independently verified. They are needed to validate local workflow and learning outcomes.
+
+No module has been audited at claim level as a result of these source checks.
