@@ -198,3 +198,93 @@ The bibliography is now more useful for planning, but it is **not yet a fully cl
 8. Local hospital SOPs, co-assistant rotation handbook, and the current official anesthesiology education/competency curriculum have not been supplied or independently verified. They are needed to validate local workflow and learning outcomes.
 
 No module has been audited at claim level as a result of these source checks.
+
+
+## 11. Module 0 — prioritized source pack (working set)
+
+**Purpose of this working set:** establish the source base for the introductory module before claim-level audit. This is a prioritized reading list, not a statement that the relevant passages have already been fully read or that the module has passed audit.
+
+### A. Primary Indonesian sources
+
+**A1. Kementerian Kesehatan RI — Kepmenkes HK.01.07/Menkes/1541/2022, PNPK Tata Laksana Anestesiologi dan Terapi Intensif.**
+
+- Official JDIH record (status shown as Berlaku; record also lists the 2015 PNPK as revoked): https://jdih.kemkes.go.id/documents/keputusan-menteri-kesehatan-nomor-hk0107menkes15412022
+- Official PDF: https://jdih.kemkes.go.id/storage/documents/pdfs/2022kepmenkes1541.pdf
+- Relevant use for Module 0: establish national clinical-guidance context, scope of anesthesiology services, and the role of the PNPK as a reference for clinical decisions and local SOP development.
+- Audit action: inspect the appendix for pre-anesthesia assessment, perioperative services, assessment responsibilities, documentation, and any explicit role/competence boundaries. Record exact appendix heading/page for each claim. Do not assume the PNPK defines a student curriculum in detail.
+
+**A2. Kementerian Kesehatan RI — Permenkes 519/Menkes/Per/III/2011, Pedoman Penyelenggaraan Pelayanan Anestesiologi dan Terapi Intensif di Rumah Sakit.**
+
+- Official JDIH record (status shown as Berlaku): https://jdih.kemkes.go.id/documents/peraturan-menteri-kesehatan-nomor-519menkesperiii2011
+- Official PDF: https://jdih.kemkes.go.id/common/dokumen/2011permenkes519.pdf
+- Relevant use for Module 0: historical/current-listed hospital service organization, team approach, supervision, perioperative service structure, and the responsibilities described for pre-anesthesia assessment.
+- Audit action: compare each potentially applicable provision against later laws, regulations, PNPK 2022, and current local hospital policy. JDIH's “Berlaku” status is a useful legal-register signal, not by itself a complete legal opinion about every provision's present application.
+- Specific caution: the 2011 regulation says the anesthesiology service is a team led by an anesthesiologist and describes the specialist's responsibility for assessment and determination of pre-anesthesia medical status. Do not turn this into an unsourced statement that trainees have independent authority.
+
+### B. Specialist textbooks — explanatory support
+
+**B1. Butterworth, Mackey & Wasnick — Morgan & Mikhail’s Clinical Anesthesiology, 7th ed., McGraw Hill, 2022.**
+
+- Publisher record: https://www.mheducation.com/highered/mhp/product/morgan-mikhail-s-clinical-anesthesiology-seventh-edition.html
+- Digital platform record: https://accessmedicine.mhmedical.com/content.aspx?bookid=3194
+- Intended role: foundational explanation of preoperative evaluation, perioperative care, patient assessment, and clinical reasoning.
+- Audit action: inspect the contents/index and actual licensed copy to identify the relevant preoperative evaluation chapter/sections. Record exact pages from the consulted edition; do not infer chapter/page numbers from another edition or online summaries.
+
+**B2. Cullen, Stock & Ortega et al. — Barash, Cullen, and Stoelting’s Clinical Anesthesia, 9th ed., Wolters Kluwer/LWW, 2023.**
+
+- Publisher platform record: https://www.wolterskluwer.com/en/solutions/ovid/barash-cullen-and-stoelting-s-clinical-anesthesia-12530
+- Intended role: deeper cross-check for the purpose, scope, and clinical context of pre-anesthesia evaluation.
+- Audit action: inspect the actual edition's contents and title page; record exact chapter/page and verify the contributor metadata against the title page.
+
+**B3. Freedman, Herbert, O’Donnell, Ross, Wilson & Allman (eds.) — Oxford Handbook of Anaesthesia, 5th ed., Oxford University Press, 2021/2022.**
+
+- Publisher record: https://academic.oup.com/book/36274
+- Intended role: concise cross-check and practical terminology.
+- Audit action: identify relevant sections in the actual edition. Do not rely on it as the sole source for disputed or safety-critical claims.
+
+### C. Professional standards — restricted / supplementary
+
+**C1. ASA — Basic Standards for Preanesthesia Care.**
+
+- Official page: https://www.asahq.org/standards-and-practice-parameters/basic-standards-for-preanesthesia-care
+- The ASA page reports last amendment 15 October 2025.
+- Intended role: identify the existence and scope of a professional standard for pre-anesthesia care.
+- Restriction: the page expressly restricts AI use/reproduction without prior ASA consent. Until permission is obtained, do not feed its protected text to an AI system, quote it, paraphrase it into module content, or claim an AI-assisted claim-level verification against its text. It can remain a bibliographic discovery link. A human reviewer with lawful access may independently assess its applicability and record an authorized citation without reproducing protected content.
+
+**C2. ASA — Statement on ASA Physical Status Classification System (2026).**
+
+- DOI/publisher record: https://doi.org/10.1097/AO9.0000000000000002
+- Not a core source for Module 0; reserve primarily for Module 3. Check license/access terms before AI-assisted extraction or reuse.
+
+### D. Sources not required as core Module 0 references
+
+**NICE NG45 — Routine preoperative tests for elective surgery (2016).** https://www.nice.org.uk/guidance/ng45
+
+- Keep for Module 4 as an international comparator on selective testing.
+- Not necessary as a core source for Module 0's introductory purpose and workflow.
+- It is UK guidance, published in 2016, with a defined elective-surgery population; it must not be presented as Indonesian policy.
+
+### E. Module 0 claim-to-source routing
+
+| Likely Module 0 claim area | First source to inspect | Secondary source | What must be confirmed |
+|---|---|---|---|
+| Meaning and purpose of pre-anesthesia assessment | PNPK 2022 | Morgan & Mikhail | Exact purpose, scope, timing, and terminology |
+| Place within perioperative anesthesia services | Permenkes 519/2011; PNPK 2022 | Barash | Pre-, intra-, and post-anesthesia service boundaries |
+| Core assessment components | Permenkes 519/2011; PNPK 2022 | Morgan & Mikhail; Oxford Handbook | History, physical examination, review of investigations/consultations, and other components actually specified |
+| Responsibility for assessment and determination | Permenkes 519/2011; PNPK 2022 | Barash | Who is accountable; distinguish qualified clinician from trainee role |
+| Investigations and consultations | PNPK 2022 | Morgan & Mikhail | Indication-based use and local SOP dependence; detailed testing rules audited in Module 4 |
+| Explanation, consent, and documentation | Permenkes 519/2011; PNPK 2022 | Morgan & Mikhail | Exact professional responsibility and documentation requirements |
+| Pre-anesthesia assessment vs pre-induction reassessment | PNPK 2022 | Current lawful professional guidance; textbook | Whether sources distinguish these processes and what terminology they use; do not invent a formal distinction if source wording differs |
+| Student learning boundary | Applicable Indonesian education/competency standard; local rotation handbook/SOP | Institutional supervisor guidance | What a co-assistant may observe, perform under supervision, document, and escalate; do not infer this from general clinical guidance alone |
+
+### F. Module 0 readiness checklist
+
+- [ ] Obtain/inspect the official PNPK 2022 appendix and record exact relevant sections/pages.
+- [ ] Compare applicable Permenkes 519/2011 provisions with current legal framework and local SOP; legal interpretation remains a separate check.
+- [ ] Obtain legitimate access to the named textbook editions and record exact relevant chapters/pages.
+- [ ] Confirm whether ASA permissions are available; otherwise exclude its protected text from AI-assisted source extraction.
+- [ ] Obtain the applicable anesthesiology education/competency curriculum and local co-assistant handbook/SOP for student-role claims.
+- [ ] Extract discrete claims from Module 0 and create claim IDs before changing the module.
+- [ ] Mark each claim as supported, needs qualification, unsupported, conflicting, or pending access.
+
+**Current status:** Module 0 source pack prioritized on 30 November 2026. Bibliographic and official-record checks have been performed for the sources linked above, but the actual chapter/page-level evidence review and claim audit are still pending. No Module 0 claim is certified by this section.
