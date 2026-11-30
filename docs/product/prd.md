@@ -189,11 +189,14 @@ Each module should contain learning objectives, concise explanations, curated re
 
 ### Authoritative anchors for initial content review
 
-- ASA Basic Standards for Preanesthesia Care, last amended October 15, 2025: https://www.asahq.org/standards-and-practice-parameters/basic-standards-for-preanesthesia-care
-- ASA Statement on ASA Physical Status Classification System, last amended October 15, 2025 and published in 2026: https://doi.org/10.1097/AO9.0000000000000002
-- NICE NG45, Routine preoperative tests for elective surgery: https://www.nice.org.uk/guidance/ng45
+- Kemenkes RI KMK HK.01.07/Menkes/1541/2022, PNPK Tata Laksana Anestesiologi dan Terapi Intensif: https://jdih.kemkes.go.id/documents/keputusan-menteri-kesehatan-nomor-hk0107menkes15412022
+- Kemenkes RI KMK HK.01.07/Menkes/1596/2024, Standar Akreditasi Rumah Sakit, especially PAB 4: https://jdih.kemkes.go.id/documents/keputusan-menteri-kesehatan-nomor-hk0107menkes15962024
+- ASA Basic Standards for Preanesthesia Care (last affirmed December 13, 2020): https://www.asahq.org/~/media/Sites/ASAHQ/Files/Public/Resources/standards-guidelines/basic-standards-for-preanesthesia-care.pdf
+- ASA Statement on ASA Physical Status Classification System, Anesthesiology Open 2026;1(1):e0002: https://doi.org/10.1097/AO9.0000000000000002
+- ASA Practice Advisory for Preanesthesia Evaluation (2012): https://www.asahq.org/~/media/sites/asahq/files/public/resources/standards-guidelines/practice-advisory-for-preanesthesia-evaluation.pdf
+- NICE NG45, Routine preoperative tests for elective surgery (2016): https://www.nice.org.uk/guidance/ng45
 
-These references are starting anchors, not a substitute for verifying the applicable Indonesian curriculum, local hospital workflow, and source licensing.
+These references are starting anchors, not a substitute for verifying the applicable Indonesian curriculum, local hospital workflow, and source licensing. KMK 1596/2024 distinguishes pre-anesthesia assessment from the separate pre-induction reassessment immediately before induction; this distinction must be reflected in the learning content.
 
 ### Engineering breakdown
 
