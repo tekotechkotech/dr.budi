@@ -70,6 +70,8 @@ Full teaching draft: [Module 1 — Focused Pre-anesthesia History](../../learnin
 
 ### 2. Focused physical assessment
 
+Full teaching draft: [Module 2 — Focused Physical Assessment](../../learning-modules/module-2-focused-physical-assessment.md).
+
 **Core content**
 - General appearance and level of distress.
 - Vital signs and relevant measurements, interpreted in context.
