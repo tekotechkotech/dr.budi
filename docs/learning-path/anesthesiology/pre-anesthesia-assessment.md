@@ -31,6 +31,8 @@ After completing this path, the learner should be able to:
 
 ### 0. Orientation: What is pre-anesthesia assessment?
 
+Full teaching draft: [Module 0 — Introduction to Pre-anesthesia Assessment](../../learning-modules/module-0-introduction-pre-anesthesia-assessment.md).
+
 **Key questions**
 - Why is assessment performed before anesthesia?
 - What information is needed before an anesthetic plan can be made?
