@@ -88,6 +88,8 @@ Full teaching draft: [Module 2 — Focused Physical Assessment](../../learning-m
 
 ### 3. ASA Physical Status and perioperative risk concepts
 
+Full teaching draft: [Module 3 — ASA Physical Status & Perioperative Risk](../../learning-modules/module-3-asa-physical-status-and-perioperative-risk.md).
+
 **Core content**
 - ASA I–VI definitions and current approved examples.
 - Emergency modifier (E), where applicable.
@@ -102,6 +104,8 @@ Full teaching draft: [Module 2 — Focused Physical Assessment](../../learning-m
 
 ### 4. Investigations, consultation, and escalation
 
+Full teaching draft: [Module 4 — Investigations, Consultation & Escalation](../../learning-modules/module-4-investigations-consultation-and-escalation.md).
+
 **Core content**
 - Tests should be selected based on patient history, physical findings, procedure, and applicable guidance—not ordered as an indiscriminate routine panel.
 - Understand the purpose and limitations of commonly encountered tests without independently ordering or interpreting them as a final clinical decision.
@@ -113,6 +117,8 @@ Full teaching draft: [Module 2 — Focused Physical Assessment](../../learning-m
 - Distinguish a finding that needs clarification from one that may require urgent escalation.
 
 ### 5. Synthesis and structured handover
+
+Full teaching draft: [Module 5 — Synthesis & Structured Handover](../../learning-modules/module-5-synthesis-and-structured-handover.md).
 
 **Core content**
 - Summarize the planned procedure and relevant patient context.
@@ -126,6 +132,8 @@ Full teaching draft: [Module 2 — Focused Physical Assessment](../../learning-m
 - Receive feedback on completeness, prioritization, and clarity.
 
 ### 6. Integrated case and knowledge challenge
+
+Full teaching draft: [Module 6 — Integrated Case & Knowledge Challenge](../../learning-modules/module-6-integrated-case-and-knowledge-challenge.md).
 
 A fictional case combines history, examination, ASA classification, relevant investigations, risk discussion, and handover.
 
