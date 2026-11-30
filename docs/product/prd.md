@@ -173,6 +173,8 @@ The initial Pre-anesthesia Assessment path is divided into:
 6. Synthesis and structured handover.
 7. Integrated case and knowledge challenge.
 
+**First authored learning module:** [Module 0 — Introduction to Pre-anesthesia Assessment](../learning-modules/module-0-introduction-pre-anesthesia-assessment.md). This is a draft teaching module and remains subject to clinical review before publication.
+
 ### Intended learning outcomes
 
 The learner should be able to explain the assessment workflow; collect relevant history; present focused examination findings; explain and cautiously apply ASA Physical Status in educational cases; identify missing information and findings requiring supervisor review; and communicate a structured summary to the supervising anesthesiologist.
