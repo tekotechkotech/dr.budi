@@ -1,0 +1,323 @@
+# Doctor Budi — Product Requirements Document
+
+> **Your Medical Journey Buddy**
+
+- **Document status:** Draft v0.1 — Discovery in progress
+- **Repository:** tekotechkotech/dr.budi
+- **Last updated:** 2026-11-30
+- **Related document:** [Project Overview](../project/overview.md)
+
+## 1. Product Summary
+
+Doctor Budi is a medical learning application delivered through **Telegram Mini Apps**, supported by an integrated **Telegram Bot** that acts as an AI learning companion.
+
+The product combines a structured, competency-informed learning path with an AI companion that helps learners understand medical concepts, discuss difficulties, reflect on their learning, and maintain continuity throughout their education.
+
+Doctor Budi is not intended to be merely a medical question-answering chatbot, nor a rigid learning management system. The learning path provides structure; Budi provides contextual academic and psychological support while the learner follows that path.
+
+### Product vision
+
+Make medical learning feel structured and less solitary by combining a clear learning journey with an AI companion that understands the learner's context and helps them move forward.
+
+## 2. Problem Statement
+
+Medical learners must navigate a large body of knowledge, connect foundational concepts to clinical practice, and prepare for assessments. Learning can become fragmented across books, notes, messaging apps, and generic AI tools.
+
+Generic chatbots can explain topics but do not necessarily provide a coherent curriculum, persistent learning progression, reliable medical references, or continuity across sessions. A static curriculum can provide structure but may not respond to an individual learner's questions, confusion, or concerns.
+
+Doctor Budi aims to address this gap through:
+- A structured learning path informed by relevant learning objectives and competencies.
+- Learning activities and assessments connected to that path.
+- An AI companion that can explain, discuss, encourage reflection, and help learners work through difficulties.
+- Persistent learner context and progress, so learning can continue rather than restart with every conversation.
+
+These are product hypotheses to validate with initial users, not claims that all learners experience the same problems.
+
+## 3. Target Users
+
+### Initial target segment
+
+Clinical clerkship students (co-assistants), beginning with a pilot focused on a learner currently undertaking an **Anesthesiology rotation**.
+
+The initial pilot should validate whether Doctor Budi can support a real rotation-specific learning journey, including relevant topics, learning objectives, case-based discussion, and knowledge checks.
+
+### Future segments
+
+- Preclinical medical students, with learning paths organized around blocks or subjects.
+- Students in other clinical rotations.
+- Graduates or learners preparing for relevant professional and competency examinations.
+- Independent medical learners studying selected topics.
+
+The product architecture should allow different learning paths and learner stages without assuming every user is a co-assistant or Anesthesiology learner.
+
+## 4. Product Experience and Platform
+
+### Telegram Mini App
+
+The Mini App is the primary structured learning space. It should provide:
+- Learning path overview and navigation.
+- Topic and learning-objective pages.
+- Learning activities and materials.
+- Knowledge challenges and assessment results.
+- Learning history and progress.
+
+### Telegram Bot
+
+The Bot provides the conversational AI companion experience:
+- Explain and discuss medical topics.
+- Help the learner understand difficult concepts.
+- Discuss educational clinical scenarios.
+- Respond to learning concerns and frustrations without judgment.
+- Continue relevant discussions using the learner's authorized learning context.
+- Send limited, useful proactive reminders or check-ins.
+
+The Mini App and Bot must use the same learner identity, profile, learning path, and session history where relevant. Users should not have to repeat context simply because they switch between the Mini App and Bot.
+
+### Initial entry experience
+
+When users open Doctor Budi, the default destination should be the **learning path**, not a mandatory onboarding conversation.
+
+Users should still be able to open a conversation with Budi from the learning experience. Essential profile information can be collected progressively and conversationally. Users should be able to explore without completing a long registration form.
+
+Telegram identity may be used as the initial account identity. The backend must validate Telegram Mini App initialization data (initData) and must never trust user identity fields supplied by the client without verification.
+
+## 5. Core Product Principles
+
+1. **Structured, not rigid.** Learning paths provide direction while allowing learners to ask questions, revisit topics, and adapt their pace.
+2. **A companion, not just a chatbot.** Budi should understand the learner's context and provide continuity across learning sessions.
+3. **Supportive, not patronizing.** Budi is empathetic and non-judgmental, but avoids empty motivational phrases, guilt, or excessive praise.
+4. **Evidence-grounded.** Medical explanations should be based on curated and traceable sources where applicable.
+5. **Learner agency.** Budi guides and supports; it does not shame, coerce, or make the learner feel monitored.
+6. **Progress based on evidence.** Topic mastery must be inferred from demonstrated learning activity and assessment, not casual conversation or model impressions.
+7. **Privacy and safety by design.** Collect only useful learner data and avoid identifiable patient information.
+
+## 6. Core User Journey
+
+The initial intended journey is:
+
+1. User opens Doctor Budi in Telegram.
+2. User lands on the learning path.
+3. User selects or resumes a topic.
+4. User studies the topic through learning materials and/or an interactive session with Budi.
+5. User completes a knowledge challenge or another suitable check for understanding.
+6. User receives explanations and feedback.
+7. The system records the activity and assessment evidence.
+8. The learning path reflects the learner's progress and suggests a reasonable next step.
+9. The learner can return later and resume the path or discuss the topic with Budi.
+
+The first release should make one complete learning loop useful and reliable before expanding to every learning mode.
+
+## 7. Learning Path and Learning Activities
+
+### Learning path
+
+A learning path should be organized around an approved or curated curriculum, rotation objectives, or competency framework appropriate to the learner's stage.
+
+Each learning unit may contain:
+- Topic and learning objectives.
+- Prerequisite or related topics, where relevant.
+- Curated learning resources and references.
+- Suggested learning activities.
+- Knowledge checks or assessment criteria.
+- Completion and progress state.
+
+The exact hierarchy (for example, curriculum → rotation/block → domain → topic → activity) remains to be finalized during product and technical design.
+
+### Initial learning loop
+
+The proposed MVP loop is:
+
+**Open learning path → choose topic → learn with Budi and/or curated material → knowledge challenge → feedback and evaluation → save progress → resume or review.**
+
+Learning modes such as detailed clinical case discussion, exam simulation, spaced repetition, and procedural skills simulation may be introduced incrementally. They are not all required for the first MVP.
+
+## 8. AI Companion Behavior
+
+Budi should behave as a supportive learning companion with the following characteristics:
+
+- **Empathetic:** acknowledges frustration or confusion without exaggeration or canned encouragement.
+- **Non-judgmental:** treats incorrect answers and repeated questions as normal parts of learning.
+- **Context-aware:** uses the learner's stage, current rotation or block, selected topic, prior learning sessions, and relevant progress when available.
+- **Explanatory:** adapts explanations to the learner's level and checks understanding when useful.
+- **Collaborative:** helps the learner reason through concepts instead of always giving an answer immediately.
+- **Honest:** distinguishes established facts, interpretation, uncertainty, and missing evidence.
+- **Non-coercive:** does not shame learners for inactivity or missed targets.
+
+### Proactive outreach
+
+Budi may initiate contact through the Telegram Bot, for example to offer a reminder, a review, or help resuming a learning path.
+
+Proactive messages must:
+- Be infrequent, useful, and respectful.
+- Be based on relevant learning context or user-configured preferences.
+- Avoid guilt, pressure, or assumptions about why the learner has been inactive.
+- Provide a clear way to continue, defer, or disable reminders.
+- Respect Telegram messaging constraints and user privacy.
+
+The inactivity threshold, reminder frequency, quiet hours, and user controls are open decisions and must be defined before implementation.
+
+## 9. Medical Knowledge and RAG
+
+Doctor Budi must not treat the language model as the sole authority for medical knowledge.
+
+The knowledge system should support:
+- Curated textbooks, recognized references, current guidelines, and official educational or competency documents where licensing permits.
+- Source metadata such as title, institution/author, edition, publication date, section, and page when available.
+- Retrieval of relevant passages for supported learning interactions.
+- Traceable source references in answers when sources are used.
+- Explicit communication when evidence is insufficient, outdated, or conflicting.
+
+The initial knowledge collection should be deliberately small and high quality. Source selection, licensing, update responsibility, and the exact initial Anesthesiology learning objectives remain to be decided.
+
+## 10. Learner Profile and Progress
+
+The learner profile should contain only data that materially improves the learning experience. Candidate fields include:
+- Telegram-linked account identity.
+- Education stage.
+- Current rotation, block, or subject.
+- Learning goals and preferences.
+- Learning path enrollment and activity history.
+- Assessment attempts, results, and feedback.
+- Topic-level progress based on recorded evidence.
+
+Progress must distinguish:
+- Not started.
+- In progress or exposed to the material.
+- Reviewed.
+- Assessed, with recorded performance.
+
+A completion indicator must not be presented as proof of clinical competence. Any mastery model requires explicit criteria and validation.
+
+## 11. MVP Scope
+
+### Proposed MVP
+
+The MVP should validate one complete, useful learning journey for the initial Anesthesiology clerkship pilot.
+
+Candidate capabilities:
+1. Telegram Mini App entry and secure Telegram identity validation.
+2. Learning path display with an initial curated Anesthesiology topic set.
+3. Topic detail with learning objectives and trusted references.
+4. Ability to discuss the selected topic with Budi through the Telegram Bot.
+5. A basic knowledge challenge with explanations and recorded results.
+6. Persistent learner progress and the ability to resume.
+7. A basic, user-controlled proactive reminder capability, if its policies are defined and tested.
+
+### Explicitly not required for the first MVP
+
+Unless discovery changes the priority, defer:
+- Full coverage of every medical school stage and clinical rotation.
+- A complete national competency-exam preparation platform.
+- Advanced adaptive scheduling or sophisticated mastery prediction.
+- Complex clinical/procedural simulation.
+- Social features, leaderboards, or public community functions.
+- Multiple standalone mobile applications.
+
+### MVP validation
+
+The MVP should be evaluated with actual initial users. Validation should examine whether users can find and follow the learning path, understand topics with Budi's help, complete knowledge checks, resume learning, and find proactive messages useful rather than intrusive.
+
+Specific targets and sample sizes are still open.
+
+## 12. Success Metrics
+
+Potential metrics for the pilot:
+- Activation: proportion of users who open a learning path and start a topic.
+- Learning loop completion: proportion who complete a topic activity and its knowledge check.
+- Return and continuity: proportion who resume a learning path in a later session.
+- Learning evidence: change in performance on comparable topic assessments, interpreted cautiously.
+- Companion usefulness: learner feedback on whether Budi's explanations and support are helpful.
+- Reminder quality: engagement and opt-out/disable rates for proactive messages.
+
+Numerical targets should be set after defining the pilot cohort and collecting a baseline. Activity volume alone must not be treated as proof of learning.
+
+## 13. Technical Direction and Constraints
+
+These are the agreed product-level technical constraints. Detailed implementation belongs in the technical specification.
+
+### Backend
+- Use **Laravel** as the primary backend.
+- Prefer Laravel-native capabilities and compatible ecosystem packages.
+- Prefer approaches and packages that support **Model Context Protocol (MCP)** integration where MCP is relevant.
+- Do not introduce a separate backend runtime or microservice without a demonstrated need.
+
+### Frontend
+- Use **Hotwire Turbo** for the web interface inside Telegram Mini Apps.
+- Prefer Laravel-rendered HTML and server-driven interactions.
+- **Do not use Livewire.**
+- Avoid introducing a SPA framework unless a concrete requirement cannot be met cleanly with the chosen approach.
+
+### Telegram
+- Use Telegram Mini Apps as the structured learning interface.
+- Use Telegram Bot API for conversational interaction and proactive messages.
+- Validate Mini App initData on the backend according to Telegram's security requirements.
+- Treat Bot and Mini App as two interfaces to the same application and learner context.
+
+### Architecture
+- Start with a modular monolith.
+- Keep domain boundaries clear between learning paths, learner profiles, sessions, knowledge retrieval, assessment, and notifications.
+- Use asynchronous jobs for workloads that should not block user interactions.
+- Add external services only when justified by performance, reliability, or ecosystem requirements.
+
+### AI and knowledge infrastructure
+- 9Router is the planned AI provider gateway, not the medical knowledge base.
+- RAG and source management must remain distinct from model-provider access.
+- Qdrant is a proposed vector database; final selection and deployment are subject to technical validation.
+- MariaDB or PostgreSQL remains to be selected for the core relational database.
+- Redis is a candidate for queues and caching.
+- A separate Python service is optional, not a default requirement.
+
+## 14. Safety, Privacy, and Reliability
+
+- Position Doctor Budi as an educational tool, not a substitute for professional clinical judgment or patient-specific medical care.
+- Do not encourage learners to rely on AI output as the sole basis for real patient-care decisions.
+- Do not send identifiable patient data to AI providers or store it as learning content.
+- Clearly distinguish fictional or de-identified educational cases from real patient records.
+- Do not fabricate references, page numbers, guidelines, or clinical recommendations.
+- Apply least-privilege access and protect learner records and credentials.
+- Keep secrets, API tokens, bot tokens, and production credentials out of the repository.
+- Define retention, deletion, backup, logging, and incident-handling policies before production use.
+
+## 15. Open Questions for Discovery
+
+The following questions remain unresolved and should be answered before the PRD is considered approved:
+
+1. What official curriculum, competency framework, or rotation objectives should define the initial Anesthesiology learning path?
+2. Which initial topics and learning objectives are in the pilot?
+3. Which textbooks, guidelines, and other sources may legally be used, and who curates them?
+4. What exact learning activity should be available in the first release: guided explanation, short quiz, case discussion, or a narrower combination?
+5. What assessment format and scoring rules are appropriate?
+6. What evidence is sufficient to mark a topic as reviewed, assessed, or mastered?
+7. What should onboarding ask, and which fields can remain optional?
+8. What are the reminder frequency, inactivity threshold, quiet hours, and opt-out behavior?
+9. Which database should be selected for the core application?
+10. What are the expected pilot size, operating budget, and service availability requirements?
+11. What data retention and deletion controls should learners have?
+12. What measurable outcomes and targets will define a successful pilot?
+
+## 16. Current Decision Log
+
+| Area | Current direction | Status |
+|---|---|---|
+| Product identity | Doctor Budi — Your Medical Journey Buddy | Agreed |
+| Product concept | Structured medical learning path + supportive AI companion | Agreed |
+| Initial users | Clinical clerkship students; initial pilot in Anesthesiology | Agreed as starting focus |
+| Future audience | Expand to preclinical and other learner stages | Direction agreed |
+| Primary platform | Telegram Mini App | Agreed |
+| Conversational companion | Integrated Telegram Bot | Agreed |
+| Initial landing | Learning path first; chat remains accessible | Agreed |
+| Companion behavior | Empathetic, non-judgmental, context-aware, non-coercive | Proposed and accepted in discussion |
+| Proactive outreach | Budi may initiate useful, limited check-ins | Direction agreed; policies open |
+| Backend | Laravel | Agreed |
+| MCP | Prefer Laravel-compatible MCP support where relevant | Agreed direction |
+| Frontend | Hotwire Turbo | Agreed |
+| Livewire | Do not use | Explicit constraint |
+| Architecture | Modular monolith initially | Agreed direction |
+| AI gateway | 9Router | Existing project direction |
+| RAG/vector DB | RAG required; Qdrant proposed | Direction; technical validation pending |
+| Core database | MariaDB or PostgreSQL | Open |
+| MVP | One complete learning loop for initial pilot | Proposed; detailed scope open |
+
+---
+
+**Approval note:** This is a working PRD draft derived from the discovery discussion and the existing project overview. Items marked open or proposed must be resolved or explicitly accepted before implementation.
