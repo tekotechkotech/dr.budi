@@ -168,10 +168,15 @@ Assessment items and scoring rubrics must be reviewed by an anesthesiology educa
 
 ## Reference and validation requirements
 
-Initial authoritative anchors:
-- American Society of Anesthesiologists (ASA), **Basic Standards for Preanesthesia Care**, last amended October 15, 2025: https://www.asahq.org/standards-and-practice-parameters/basic-standards-for-preanesthesia-care
-- American Society of Anesthesiologists, **Statement on ASA Physical Status Classification System**, last amended October 15, 2025; published in *Anesthesiology Open* in 2026: https://doi.org/10.1097/AO9.0000000000000002
-- NICE guideline NG45, **Routine preoperative tests for elective surgery**: https://www.nice.org.uk/guidance/ng45
+Initial authoritative anchors (prioritize Indonesian policy for local context):
+- Kementerian Kesehatan RI, **KMK HK.01.07/Menkes/1541/2022 — PNPK Tata Laksana Anestesiologi dan Terapi Intensif**. The decision is listed as in force in JDIH Kemenkes and establishes the PNPK as a reference for clinicians, healthcare facilities, and educational institutions: https://jdih.kemkes.go.id/documents/keputusan-menteri-kesehatan-nomor-hk0107menkes15412022
+- Kementerian Kesehatan RI, **KMK HK.01.07/Menkes/1596/2024 — Standar Akreditasi Rumah Sakit**, especially PAB 4 (pre-anesthesia and pre-induction assessment): https://jdih.kemkes.go.id/documents/keputusan-menteri-kesehatan-nomor-hk0107menkes15962024
+- American Society of Anesthesiologists (ASA), **Basic Standards for Preanesthesia Care**. The ASA PDF states it was last affirmed December 13, 2020 (not 2025): https://www.asahq.org/~/media/Sites/ASAHQ/Files/Public/Resources/standards-guidelines/basic-standards-for-preanesthesia-care.pdf
+- ASA, **Statement on ASA Physical Status Classification System**, *Anesthesiology Open* 2026;1(1):e0002, DOI: https://doi.org/10.1097/AO9.0000000000000002
+- ASA, **Practice Advisory for Preanesthesia Evaluation**, 2012. Treat this as an advisory, not a binding standard; it explicitly says local policies and clinical judgment remain relevant: https://www.asahq.org/~/media/sites/asahq/files/public/resources/standards-guidelines/practice-advisory-for-preanesthesia-evaluation.pdf
+- NICE guideline NG45, **Routine preoperative tests for elective surgery** (2016), useful as an international reference for selective rather than indiscriminate routine testing; adapt only after checking Indonesian policy and local practice: https://www.nice.org.uk/guidance/ng45
+
+Important interpretation from Indonesian KMK 1596/2024: pre-anesthesia assessment and pre-induction assessment are distinct. The latter is a separate reassessment immediately before induction, focused on current physiological stability and readiness. The standard assigns these assessments to competent professionals with clinical authority; it does not authorize students to make independent clinical decisions.
 
 Before publication:
 - Confirm the applicable Indonesian curriculum and local rotation learning objectives.
