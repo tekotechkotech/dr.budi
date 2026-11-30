@@ -79,6 +79,15 @@ When users open Doctor Budi, the default destination should be the **learning pa
 
 Users should still be able to open a conversation with Budi from the learning experience. Essential profile information can be collected progressively and conversationally. Users should be able to explore without completing a long registration form.
 
+### Minimal onboarding
+
+The initial onboarding should collect only three contextual details, all of which may be skipped and edited later:
+- **Education stage:** for example, preclinical student, clinical clerkship student (co-assistant), general practitioner, or independent learner.
+- **Current learning focus:** for example, Anesthesiology rotation, a preclinical block, or a specific topic.
+- **Learning goal:** for example, follow the learning path, understand a topic, prepare for an assessment, or discuss a case.
+
+Telegram account identity should be obtained from securely validated Telegram Mini App data; users should not be asked to re-enter a Telegram ID, phone number, or email merely to identify their account. The three onboarding details provide learning context, not account authentication. Avoid blocking access to the learning path when a user skips any of them.
+
 Telegram identity may be used as the initial account identity. The backend must validate Telegram Mini App initialization data (initData) and must never trust user identity fields supplied by the client without verification.
 
 ## 5. Core Product Principles
@@ -96,14 +105,17 @@ Telegram identity may be used as the initial account identity. The backend must 
 The initial intended journey is:
 
 1. User opens Doctor Budi in Telegram.
-2. User lands on the learning path.
-3. User selects or resumes a topic.
-4. User studies the topic through learning materials and/or an interactive session with Budi.
-5. User completes a knowledge challenge or another suitable check for understanding.
-6. User receives explanations and feedback.
-7. The system records the activity and assessment evidence.
-8. The learning path reflects the learner's progress and suggests a reasonable next step.
-9. The learner can return later and resume the path or discuss the topic with Budi.
+2. User may provide the three optional onboarding details: education stage, current learning focus, and learning goal.
+3. User lands on the learning path, with a relevant starting suggestion when enough context is available.
+4. If the learner is unsure where to begin, they can start a short, adaptive discovery conversation with Budi.
+5. Budi asks one simple question at a time and chooses the next question based on the learner's answer.
+6. When the learner cannot identify a goal or topic, Budi reframes the prompt around a concrete concern or situation and may offer a light, approachable topic.
+7. The learner can accept the suggestion, ask for another, skip it, or leave without pressure.
+8. The learner studies the selected topic through learning materials and/or an interactive session with Budi.
+9. The learner completes a knowledge challenge or another suitable check for understanding.
+10. The learner receives explanations and feedback; the system records activity and assessment evidence.
+11. The learning path reflects progress and suggests a reasonable next step.
+12. The learner can return later and resume the path or discuss the topic with Budi.
 
 The first release should make one complete learning loop useful and reliable before expanding to every learning mode.
 
@@ -123,11 +135,26 @@ Each learning unit may contain:
 
 The exact hierarchy (for example, curriculum → rotation/block → domain → topic → activity) remains to be finalized during product and technical design.
 
+### Guided discovery for learners who are unsure where to start
+
+The first-use experience should support a conversational, adaptive discovery flow (inspired by a "Grill Me" approach), rather than requiring the learner to know a precise topic or learning objective upfront.
+
+Behavioral requirements:
+- Ask one short question at a time; do not present a long questionnaire.
+- Adapt the next question to the learner's previous answer.
+- Start with an open question about what the learner wants or needs to learn. If the learner is unsure, reframe it around a concrete upcoming situation, concern, or difficulty.
+- Offer examples or a light introductory topic when the learner has no clear answer.
+- Let the learner accept, change, skip, or postpone a suggestion.
+- Never interpret uncertainty as lack of motivation or pressure the learner to continue.
+- Use the answers to suggest a relevant starting topic and update the learning context, not to make unsupported assumptions about competence.
+
+For the initial Anesthesiology pilot, the flow may ask what the learner would most like to feel more prepared for during the coming rotation or upcoming duties. It should not assume the learner already knows the specialty's topic taxonomy.
+
 ### Initial learning loop
 
 The proposed MVP loop is:
 
-**Open learning path → choose topic → learn with Budi and/or curated material → knowledge challenge → feedback and evaluation → save progress → resume or review.**
+**Open learning path → optional guided discovery → choose or accept a light starting topic → learn with Budi and/or curated material → knowledge challenge → feedback and evaluation → save progress → resume or review.**
 
 Learning modes such as detailed clinical case discussion, exam simulation, spaced repetition, and procedural skills simulation may be introduced incrementally. They are not all required for the first MVP.
 
@@ -288,7 +315,7 @@ The following questions remain unresolved and should be answered before the PRD 
 4. What exact learning activity should be available in the first release: guided explanation, short quiz, case discussion, or a narrower combination?
 5. What assessment format and scoring rules are appropriate?
 6. What evidence is sufficient to mark a topic as reviewed, assessed, or mastered?
-7. What should onboarding ask, and which fields can remain optional?
+7. Which exact prompts and branching rules should the guided discovery flow use, and how should suggested starter topics be selected?
 8. What are the reminder frequency, inactivity threshold, quiet hours, and opt-out behavior?
 9. Which database should be selected for the core application?
 10. What are the expected pilot size, operating budget, and service availability requirements?
@@ -306,6 +333,8 @@ The following questions remain unresolved and should be answered before the PRD 
 | Primary platform | Telegram Mini App | Agreed |
 | Conversational companion | Integrated Telegram Bot | Agreed |
 | Initial landing | Learning path first; chat remains accessible | Agreed |
+| Minimal onboarding | Education stage, current learning focus, and learning goal; all skippable/editable | Agreed |
+| First-use discovery | Adaptive one-question-at-a-time discovery; if unsure, reframe and offer a light topic without pressure | Agreed direction |
 | Companion behavior | Empathetic, non-judgmental, context-aware, non-coercive | Proposed and accepted in discussion |
 | Proactive outreach | Budi may initiate useful, limited check-ins | Direction agreed; policies open |
 | Backend | Laravel | Agreed |
